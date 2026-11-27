@@ -16,5 +16,4 @@ My role focused on turning raw information and campaign themes into scannable, v
       <br />
       <sub><b>[Title 2]</b> — [Brief caption or theme]</sub>
     </td>
-  </tr>
-  <tr>
+  
