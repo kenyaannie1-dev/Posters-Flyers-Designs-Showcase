@@ -1,4 +1,4 @@
-# Posters-Flyers-Designed-using-Adobe-photoshop-and-canva
+# Posters-Designed-using-Adobe-photoshop-and-canva
 ## Executive Summary
 I designed a collection of posters and flyers to ensure visibility, support outreach, awareness, and stakeholder communication . Each piece was created to communicate key messages clearly at a glance—whether posted in public spaces, shared on digital channels, or distributed at events.
 
